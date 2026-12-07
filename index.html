@@ -1,294 +1,1782 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NUNHA CREATIVE</title>
-<meta name="description" content="Halaman pribadi NUNHA CREATIVE, kreator visual dan digital.">
-<meta name="theme-color" content="#0B0F2A">
-<meta property="og:title" content="NUNHA CREATIVE">
-<meta property="og:description" content="Kreator visual dan digital.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238B6CFF'/%3E%3Cstop offset='1' stop-color='%23FF5E8A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='32' fill='url(%23g)'/%3E%3Cpath d='M20 46V18h5l14 20V18h5v28h-5L25 26v20z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --ink: #0B0F2A;
-    --violet: #8B6CFF;
-    --indigo: #4B3FD9;
-    --rose: #FF5E8A;
-    --blue: #3D7BFF;
-    --teal: #1FD6C6;
-    --amber: #FFB547;
-    --sky: #5BC8FF;
-    --mist: #F2F4FA;
-    --dim: #BAC3D8;
-    --serif: "Cormorant Garamond", "Times New Roman", serif;
-    --sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
-    --pad: clamp(1.75rem, 6vw, 5.5rem);
-  }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    min-height: 100dvh;
-    background: var(--ink);
-    color: var(--mist);
-    font-family: var(--sans);
-    font-weight: 300;
-    font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
-    line-height: 1.7;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-  a { color: inherit; }
-  :focus-visible { outline: 2px solid var(--amber); outline-offset: 5px; }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-  /* Latar: hanya warna yang berdekatan (ungu, indigo, merah muda, biru) agar tidak keruh */
-  .aurora { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
-  .b {
-    position: absolute;
-    width: clamp(320px, 52vw, 720px);
-    aspect-ratio: 1;
-    border-radius: 50%;
-    filter: blur(100px);
-    opacity: .62;
-    will-change: transform;
-  }
-  .b1 { background: var(--violet); top: -16%; left: -14%;   animation: d1 26s ease-in-out infinite alternate; }
-  .b2 { background: var(--rose);   top: 14%;  right: -22%;  animation: d2 30s ease-in-out infinite alternate; opacity: .5; }
-  .b3 { background: var(--blue);   bottom: -22%; left: -16%; animation: d3 28s ease-in-out infinite alternate; opacity: .5; }
-  .b4 { background: var(--indigo); bottom: -18%; right: -14%; animation: d4 24s ease-in-out infinite alternate; opacity: .7; }
-  @keyframes d1 { to { transform: translate(16vw, 12vh) scale(1.1); } }
-  @keyframes d2 { to { transform: translate(-14vw, 16vh) scale(.92); } }
-  @keyframes d3 { to { transform: translate(14vw, -12vh) scale(1.12); } }
-  @keyframes d4 { to { transform: translate(-14vw, -10vh) scale(1.08); } }
+  <!-- SEO & Social Metadata -->
+  <title>NUNHA CREATIVE | Creative Ideas. Digital Experiences.</title>
+  <meta name="description" content="NUNHA CREATIVE by Kang Ujeck. Creative Ideas. Digital Experiences. Personal digital creative identity." />
+  <meta name="keywords" content="NUNHA CREATIVE, Kang Ujeck, Creative Designer, Digital Experiences, Futuristic Web Design" />
+  <meta name="author" content="Kang Ujeck — NUNHA CREATIVE" />
+  <meta name="theme-color" content="#071426" />
+  <meta name="robots" content="index, follow" />
 
-  /* Bayangan bawah supaya teks dan footer tetap jelas */
-  .shade {
-    position: fixed; inset: 0; pointer-events: none;
-    background: linear-gradient(to bottom, rgba(11,15,42,0) 38%, rgba(11,15,42,.78) 100%);
-  }
-  .glow {
-    position: fixed; inset: 0; pointer-events: none;
-    background: radial-gradient(420px circle at var(--x, 70%) var(--y, 30%),
-      rgba(255, 255, 255, .14), transparent 70%);
-  }
-  .frame {
-    position: fixed; inset: clamp(12px, 2vw, 28px);
-    border: 1px solid rgba(255, 255, 255, .22);
-    pointer-events: none;
-  }
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NUNHA CREATIVE — Kang Ujeck" />
+  <meta property="og:description" content="Creative Ideas. Digital Experiences." />
+  <meta property="og:site_name" content="NUNHA CREATIVE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NUNHA CREATIVE — Kang Ujeck" />
+  <meta name="twitter:description" content="Creative Ideas. Digital Experiences." />
 
-  .page {
-    position: relative;
-    min-height: 100vh;
-    min-height: 100dvh;
-    padding: calc(var(--pad) * .8) var(--pad) calc(var(--pad) * .55);
-    display: grid;
-    grid-template-rows: auto 1fr auto;
-  }
+  <!-- Inline Geometric SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%239ACBFF'/%3E%3Cstop offset='50%25' stop-color='%232864C5'/%3E%3Cstop offset='100%25' stop-color='%23071426'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%23071426'/%3E%3Ccircle cx='32' cy='32' r='22' fill='url(%23g)' opacity='0.9'/%3E%3Ccircle cx='25' cy='24' r='6' fill='%23F5F8FF' opacity='0.75'/%3E%3C/svg%3E" />
 
-  /* Monogram */
-  .mono {
-    width: 3.25rem; height: 3.25rem;
-    display: grid; place-items: center;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, .4);
-    background: rgba(255, 255, 255, .06);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    font-family: var(--serif);
-    font-size: 1.75rem;
-    font-weight: 400;
-    line-height: 1;
-    color: #fff;
-  }
+  <!-- Performance-Optimized Typography: Syne (Avant-Garde Geometric Display) & Space Grotesk (Editorial Neo-Grotesque) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
 
-  .intro { align-self: end; padding-bottom: clamp(2.25rem, 6vw, 4.5rem); }
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & CALM BLUE PALETTE
+       ========================================================================== */
+    :root {
+      --deep-navy: #071426;
+      --midnight-blue: #102B50;
+      --cobalt-blue: #2864C5;
+      --ice-blue: #9ACBFF;
+      --soft-white: #F5F8FF;
 
-  h1 {
-    margin: 0;
-    font-family: var(--serif);
-    font-weight: 300;
-    font-size: clamp(4rem, 15.5vw, 13rem);
-    line-height: .95;
-    letter-spacing: -0.02em;
-  }
-  h1 .line { display: block; overflow: hidden; padding-bottom: .14em; }
-  h1 .line:nth-child(2) { padding-left: .55em; }
-  h1 .line span {
-    display: block;
-    background: linear-gradient(100deg, #FFFFFF 10%, #FFE2BF 50%, #FFB8CC 95%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-    transform: translateY(105%);
-    animation: rise 1.3s cubic-bezier(.16, .84, .3, 1) forwards;
-  }
-  h1 .line:nth-child(2) span { animation-delay: .14s; }
-  @keyframes rise { to { transform: none; } }
+      --glass-bg: rgba(16, 43, 80, 0.26);
+      --glass-bg-hover: rgba(40, 100, 197, 0.32);
+      --glass-border: rgba(154, 203, 255, 0.24);
+      --glass-border-strong: rgba(245, 248, 255, 0.55);
 
-  .rule {
-    width: clamp(4rem, 10vw, 8rem);
-    height: 2px;
-    background: linear-gradient(90deg, var(--amber), var(--rose), var(--violet), var(--sky));
-    margin: clamp(1.5rem, 4vw, 2.75rem) 0 1.4rem;
-    transform-origin: left;
-    transform: scaleX(0);
-    animation: draw .9s ease .9s forwards;
-  }
-  @keyframes draw { to { transform: scaleX(1); } }
+      --font-display: 'Syne', 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --font-editorial: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 
-  .fade { opacity: 0; animation: show 1s ease forwards; }
-  .fade.d0 { animation-delay: .2s; }
-  .fade.d1 { animation-delay: 1.1s; }
-  .fade.d2 { animation-delay: 1.3s; }
-  @keyframes show { to { opacity: 1; } }
+      --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-liquid: cubic-bezier(0.22, 1, 0.36, 1);
 
-  .lead {
-    margin: 0;
-    max-width: 30ch;
-    font-size: clamp(1.0625rem, 1rem + .4vw, 1.3125rem);
-    font-weight: 400;
-    color: #fff;
-    text-wrap: balance;
-  }
+      /* Dynamic pointer coordinates updated via JS */
+      --pointer-x: 50vw;
+      --pointer-y: 45vh;
+    }
 
-  /* Ikon sosial media */
-  .links {
-    list-style: none; margin: 1.9rem 0 0; padding: 0;
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: clamp(.5rem, 2vw, .85rem);
-    max-width: 25rem;
-  }
-  .links li { margin: 0; min-width: 0; }
-  .links a {
-    display: grid; place-items: center;
-    aspect-ratio: 1;
-    width: 100%;
-    color: #fff;
-    border: 1px solid var(--c);
-    background: color-mix(in srgb, var(--c) 20%, transparent);
-    border-radius: 50%;
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    transition: background .25s ease, color .25s ease, transform .25s ease;
-  }
-  .links svg { width: 44%; height: 44%; display: block; }
-  .links a:hover, .links a:focus-visible { background: var(--c); color: var(--ink); transform: translateY(-3px); }
-  .links li:nth-child(1) { --c: var(--rose); }
-  .links li:nth-child(2) { --c: var(--violet); }
-  .links li:nth-child(3) { --c: var(--teal); }
-  .links li:nth-child(4) { --c: var(--amber); }
-  .links li:nth-child(5) { --c: var(--sky); }
+    /* ==========================================================================
+       2. RESET & BASE CANVAS
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  footer {
-    border-top: 1px solid rgba(255, 255, 255, .22);
-    padding-top: 1.25rem;
-    font-size: .875rem;
-    color: var(--dim);
-    letter-spacing: .02em;
-  }
+    html {
+      font-size: 16px;
+      background-color: var(--deep-navy);
+      color: var(--soft-white);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
 
-  @media (max-width: 640px) {
-    .page { padding: 2.75rem 1.75rem 2rem; }
-    h1 { font-size: clamp(3.5rem, 19vw, 6.5rem); line-height: 1; }
-    h1 .line { padding-bottom: .16em; }
-    h1 .line:nth-child(2) { padding-left: .3em; }
-    .lead { max-width: 100%; }
-    .mono { width: 2.9rem; height: 2.9rem; font-size: 1.55rem; }
-    footer { font-size: .8125rem; }
-  }
-  @media (hover: none) {
-    .links a:hover { transform: none; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .b { animation: none; }
-    h1 .line span, .rule, .fade { animation: none; transform: none; opacity: 1; }
-    .links a { transition: none; }
-  }
-</style>
+    body {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      width: 100%;
+      overflow-x: hidden;
+      font-family: var(--font-editorial);
+      background: var(--deep-navy);
+      color: var(--soft-white);
+      selection-background-color: var(--cobalt-blue);
+    }
+
+    ::selection {
+      background: rgba(40, 100, 197, 0.55);
+      color: var(--soft-white);
+    }
+
+    /* ==========================================================================
+       3. ATMOSPHERIC LIVING BACKGROUND LAYERS
+       ========================================================================== */
+    .stage-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+      background: radial-gradient(circle at 72% 28%, rgba(40, 100, 197, 0.24) 0%, rgba(16, 43, 80, 0.42) 38%, var(--deep-navy) 78%);
+    }
+
+    /* Animated Mesh Gradient Orbs */
+    .mesh-layer {
+      position: absolute;
+      inset: -18%;
+      filter: blur(84px);
+      opacity: 0.92;
+      transform: translate3d(0, 0, 0);
+      will-change: transform;
+    }
+
+    .mesh-orb {
+      position: absolute;
+      border-radius: 50%;
+      mix-blend-mode: screen;
+      will-change: transform;
+    }
+
+    .mesh-orb--1 {
+      width: 58vw;
+      height: 58vw;
+      max-width: 820px;
+      max-height: 820px;
+      top: -12%;
+      right: -6%;
+      background: radial-gradient(circle at 38% 38%, rgba(154, 203, 255, 0.42), rgba(40, 100, 197, 0.34) 45%, rgba(16, 43, 80, 0) 72%);
+      animation: meshDriftOne 19s ease-in-out infinite alternate;
+    }
+
+    .mesh-orb--2 {
+      width: 64vw;
+      height: 52vw;
+      max-width: 920px;
+      max-height: 760px;
+      bottom: -22%;
+      left: -14%;
+      background: radial-gradient(circle at 50% 50%, rgba(40, 100, 197, 0.45), rgba(16, 43, 80, 0.48) 52%, rgba(7, 20, 38, 0) 75%);
+      animation: meshDriftTwo 23s ease-in-out infinite alternate;
+    }
+
+    .mesh-orb--3 {
+      width: 42vw;
+      height: 42vw;
+      max-width: 620px;
+      max-height: 620px;
+      top: 34%;
+      left: 26%;
+      background: radial-gradient(circle at 50% 50%, rgba(154, 203, 255, 0.16), rgba(40, 100, 197, 0.18) 45%, rgba(7, 20, 38, 0) 74%);
+      animation: meshDriftThree 27s ease-in-out infinite alternate;
+    }
+
+    @keyframes meshDriftOne {
+      0%   { transform: translate3d(0%, 0%, 0) scale(1) rotate(0deg); }
+      50%  { transform: translate3d(-6%, 5%, 0) scale(1.08) rotate(8deg); }
+      100% { transform: translate3d(-2%, -4%, 0) scale(0.96) rotate(-6deg); }
+    }
+
+    @keyframes meshDriftTwo {
+      0%   { transform: translate3d(0%, 0%, 0) scale(1); }
+      50%  { transform: translate3d(8%, -6%, 0) scale(1.1); }
+      100% { transform: translate3d(3%, 4%, 0) scale(0.98); }
+    }
+
+    @keyframes meshDriftThree {
+      0%   { transform: translate3d(0%, 0%, 0) scale(0.95); }
+      50%  { transform: translate3d(-8%, -5%, 0) scale(1.14); }
+      100% { transform: translate3d(7%, 6%, 0) scale(1.02); }
+    }
+
+    /* Real-Time 3D Liquid Sphere & Chrome Canvas */
+    #art-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 1.5s var(--ease-cinematic);
+    }
+
+    body.is-ready #art-canvas {
+      opacity: 1;
+    }
+
+    /* Mouse-Follow Soft Blue Ambient Spotlight */
+    .ambient-cursor-light {
+      position: fixed;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: radial-gradient(
+        560px circle at var(--pointer-x) var(--pointer-y),
+        rgba(154, 203, 255, 0.14),
+        rgba(40, 100, 197, 0.08) 38%,
+        transparent 72%
+      );
+      mix-blend-mode: screen;
+      transition: opacity 0.6s ease;
+    }
+
+    /* Subtle Architectural Depth Hairlines (Pure Visual Geometry) */
+    .editorial-grid-lines {
+      position: fixed;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 1.8s var(--ease-cinematic) 0.45s;
+    }
+
+    body.is-ready .editorial-grid-lines {
+      opacity: 1;
+    }
+
+    .hairline-v {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: clamp(24px, 7.5vw, 118px);
+      width: 1px;
+      background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(154, 203, 255, 0.14) 22%,
+        rgba(154, 203, 255, 0.07) 75%,
+        transparent 100%
+      );
+    }
+
+    .hairline-arc {
+      position: absolute;
+      width: min(76vw, 880px);
+      height: min(76vw, 880px);
+      right: -18vw;
+      top: 50%;
+      transform: translateY(-52%);
+      border-radius: 50%;
+      border: 1px solid rgba(154, 203, 255, 0.085);
+      box-shadow: inset 0 0 60px rgba(40, 100, 197, 0.05);
+    }
+
+    .hairline-arc::after {
+      content: "";
+      position: absolute;
+      inset: 14%;
+      border-radius: 50%;
+      border: 1px solid rgba(245, 248, 255, 0.05);
+    }
+
+    /* Subtle Cinema Film Grain Noise Texture */
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      opacity: 0.045;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 220px 220px;
+    }
+
+    /* ==========================================================================
+       4. CINEMATIC ENTRANCE VEIL
+       ========================================================================== */
+    .entrance-veil {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      background: radial-gradient(circle at 50% 50%, #0d2342 0%, var(--deep-navy) 75%);
+      pointer-events: none;
+      opacity: 1;
+      transition: opacity 1.15s var(--ease-cinematic), visibility 1.15s;
+    }
+
+    body.is-ready .entrance-veil {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    /* ==========================================================================
+       5. ASYMMETRIC EDITORIAL LAYOUT STAGE
+       ========================================================================== */
+    .canvas-stage {
+      position: relative;
+      z-index: 10;
+      min-height: 100vh;
+      min-height: 100svh;
+      width: 100%;
+      max-width: 1640px;
+      margin: 0 auto;
+      padding: clamp(24px, 4.2vw, 56px) clamp(22px, 5vw, 72px);
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      grid-template-columns: 1fr;
+      gap: clamp(24px, 4vh, 48px);
+    }
+
+    /* --- TOP ASYMMETRIC IDENTITY HEADER --- */
+    .identity-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-left: clamp(0px, 3vw, 48px);
+      will-change: transform;
+    }
+
+    .personal-signature {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 20px 10px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(154, 203, 255, 0.11), rgba(16, 43, 80, 0.24));
+      border: 1px solid rgba(154, 203, 255, 0.22);
+      backdrop-filter: blur(18px) saturate(145%);
+      -webkit-backdrop-filter: blur(18px) saturate(145%);
+      box-shadow:
+        0 10px 30px rgba(7, 20, 38, 0.42),
+        inset 0 1px 0 rgba(245, 248, 255, 0.28);
+      opacity: 0;
+      transform: translate3d(0, -18px, 0);
+      transition: opacity 1s var(--ease-cinematic) 0.25s, transform 1s var(--ease-cinematic) 0.25s;
+    }
+
+    body.is-ready .personal-signature {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .signature-orb {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, var(--soft-white), var(--ice-blue) 52%, var(--cobalt-blue));
+      box-shadow: 0 0 14px rgba(154, 203, 255, 0.9), 0 0 28px rgba(40, 100, 197, 0.7);
+      animation: pulseGlow 3.6s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50%      { transform: scale(1.22); opacity: 1; }
+    }
+
+    .personal-name {
+      font-family: var(--font-editorial);
+      font-size: clamp(0.75rem, 1.05vw, 0.9rem);
+      font-weight: 500;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: var(--soft-white);
+      text-shadow: 0 0 22px rgba(154, 203, 255, 0.35);
+      margin-right: -0.34em;
+    }
+
+    /* --- HERO VISUAL COMPOSITION (DOMINANT NUNHA + ASYMMETRIC CREATIVE) --- */
+    .hero-composition {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      width: 100%;
+      padding-left: clamp(0px, 2.8vw, 46px);
+      padding-top: clamp(8px, 2vh, 28px);
+      padding-bottom: clamp(12px, 3vh, 36px);
+    }
+
+    .brand-lockup {
+      position: relative;
+      width: fit-content;
+      max-width: 100%;
+      will-change: transform;
+    }
+
+    /* Subtle Parallax Ghost Outline Behind NUNHA for 3D Editorial Depth */
+    .brand-ghost {
+      position: absolute;
+      inset: 0;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3.35rem, 15.8vw, 14.8rem);
+      line-height: 0.88;
+      letter-spacing: -0.045em;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(154, 203, 255, 0.16);
+      transform: translate3d(10px, 12px, 0);
+      pointer-events: none;
+      user-select: none;
+      opacity: 0;
+      transition: opacity 1.4s var(--ease-cinematic) 0.6s;
+      white-space: nowrap;
+    }
+
+    body.is-ready .brand-ghost {
+      opacity: 1;
+    }
+
+    /* Oversized Dominant NUNHA Metallic Blue Display Typography */
+    .brand-title {
+      position: relative;
+      display: inline-flex;
+      flex-wrap: nowrap;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3.35rem, 15.8vw, 14.8rem);
+      line-height: 0.88;
+      letter-spacing: -0.045em;
+      text-transform: uppercase;
+      user-select: none;
+      filter: drop-shadow(0 18px 46px rgba(7, 20, 38, 0.65))
+              drop-shadow(0 0 38px rgba(40, 100, 197, 0.24));
+    }
+
+    .char-mask {
+      display: inline-block;
+      overflow: hidden;
+      padding: 0.06em 0.015em 0.1em;
+      margin: -0.06em -0.015em -0.1em;
+    }
+
+    .char {
+      display: inline-block;
+      background-image: linear-gradient(
+        118deg,
+        #F5F8FF 0%,
+        #CFE6FF 18%,
+        #9ACBFF 34%,
+        #3D7BE0 52%,
+        #9ACBFF 68%,
+        #F5F8FF 84%,
+        #80B7FF 100%
+      );
+      background-size: 240% 240%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      transform: translate3d(0, 118%, 0) skewY(5deg);
+      opacity: 0;
+      filter: blur(10px);
+      transition:
+        transform 1.15s var(--ease-cinematic),
+        opacity 0.95s var(--ease-cinematic),
+        filter 1.05s var(--ease-cinematic);
+      transition-delay: calc(0.18s + var(--i) * 0.075s);
+      animation: metallicSheen 10s ease-in-out infinite alternate;
+      animation-delay: calc(var(--i) * -0.45s);
+    }
+
+    body.is-ready .char {
+      transform: translate3d(0, 0, 0) skewY(0deg);
+      opacity: 1;
+      filter: blur(0px);
+    }
+
+    @keyframes metallicSheen {
+      0%   { background-position: 0% 35%; }
+      50%  { background-position: 85% 65%; }
+      100% { background-position: 20% 45%; }
+    }
+
+    /* Asymmetric Complement: CREATIVE + Luminous Architectural Rule */
+    .brand-sub-row {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2.4vw, 28px);
+      margin-top: clamp(12px, 2vw, 26px);
+      margin-left: clamp(6px, 26vw, 390px);
+      opacity: 0;
+      transform: translate3d(-24px, 14px, 0);
+      transition: opacity 1.1s var(--ease-cinematic) 0.62s, transform 1.1s var(--ease-cinematic) 0.62s;
+    }
+
+    body.is-ready .brand-sub-row {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .brand-rule {
+      display: block;
+      width: clamp(38px, 6.5vw, 108px);
+      height: 1px;
+      background: linear-gradient(90deg, rgba(154, 203, 255, 0), rgba(154, 203, 255, 0.85), rgba(245, 248, 255, 0.95));
+      box-shadow: 0 0 14px rgba(154, 203, 255, 0.55);
+      flex-shrink: 0;
+    }
+
+    .brand-sub {
+      font-family: var(--font-editorial);
+      font-size: clamp(0.88rem, 1.85vw, 1.55rem);
+      font-weight: 400;
+      letter-spacing: 0.56em;
+      text-transform: uppercase;
+      color: var(--ice-blue);
+      text-shadow: 0 0 26px rgba(40, 100, 197, 0.65);
+      margin-right: -0.56em;
+    }
+
+    /* --- BOTTOM ASYMMETRIC STAGE: TAGLINE + FLOATING LIQUID GLASS SOCIAL CONSTELLATION --- */
+    .lower-stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "tagline socials"
+        "footer  socials";
+      align-items: end;
+      gap: clamp(24px, 3vw, 44px);
+      padding-left: clamp(0px, 2.8vw, 46px);
+    }
+
+    /* Editorial Tagline Block */
+    .tagline-block {
+      grid-area: tagline;
+      max-width: 460px;
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+      transition: opacity 1.1s var(--ease-cinematic) 0.78s, transform 1.1s var(--ease-cinematic) 0.78s;
+      will-change: transform;
+    }
+
+    body.is-ready .tagline-block {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .tagline-text {
+      position: relative;
+      display: inline-block;
+      font-family: var(--font-editorial);
+      font-size: clamp(1.08rem, 2.05vw, 1.62rem);
+      font-weight: 300;
+      line-height: 1.38;
+      letter-spacing: -0.01em;
+      color: rgba(245, 248, 255, 0.92);
+      padding-left: 18px;
+      border-left: 2px solid rgba(154, 203, 255, 0.45);
+      text-shadow: 0 4px 24px rgba(7, 20, 38, 0.6);
+    }
+
+    .tagline-text span {
+      display: inline-block;
+      background: linear-gradient(95deg, var(--soft-white) 10%, var(--ice-blue) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 500;
+    }
+
+    /* --- SOCIAL MEDIA: FLOATING LIQUID GLASS ICONS (SOLE INTERACTIVE SECTION) --- */
+    .social-constellation {
+      grid-area: socials;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: clamp(12px, 1.55vw, 22px);
+      padding-bottom: 6px;
+      perspective: 900px;
+    }
+
+    .social-slot {
+      position: relative;
+      --float-offset: 0px;
+      --float-duration: 5.4s;
+      --float-delay: 0s;
+      transform: translate3d(0, var(--float-offset), 0);
+      opacity: 0;
+      transition: opacity 0.95s var(--ease-cinematic), transform 1.05s var(--ease-cinematic);
+      transition-delay: calc(0.82s + var(--idx) * 0.08s);
+    }
+
+    /* Subtle Asymmetric Sculptural Wave Elevation on Desktop */
+    .social-slot:nth-child(1) { --float-offset: 4px;   --float-duration: 5.6s; --float-delay: -0.2s; }
+    .social-slot:nth-child(2) { --float-offset: -10px; --float-duration: 6.1s; --float-delay: -1.4s; }
+    .social-slot:nth-child(3) { --float-offset: 2px;   --float-duration: 5.2s; --float-delay: -2.6s; }
+    .social-slot:nth-child(4) { --float-offset: -12px; --float-duration: 6.4s; --float-delay: -0.9s; }
+    .social-slot:nth-child(5) { --float-offset: -2px;  --float-duration: 5.8s; --float-delay: -3.1s; }
+
+    body.is-ready .social-slot {
+      opacity: 1;
+    }
+
+    .social-float-wrap {
+      animation: gentleFloat var(--float-duration) ease-in-out infinite alternate;
+      animation-delay: var(--float-delay);
+      will-change: transform;
+    }
+
+    @keyframes gentleFloat {
+      0%   { transform: translate3d(0, 0px, 0); }
+      100% { transform: translate3d(0, -7px, 0); }
+    }
+
+    .social-glass-link {
+      --glow-intensity: 0;
+      --mx: 50%;
+      --my: 50%;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: clamp(54px, 4.4vw, 64px);
+      height: clamp(54px, 4.4vw, 64px);
+      border-radius: 20px;
+      color: var(--soft-white);
+      text-decoration: none;
+      cursor: pointer;
+      outline: none;
+      transform-style: preserve-3d;
+      will-change: transform;
+
+      /* Liquid Glass Material */
+      background:
+        radial-gradient(
+          circle at var(--mx) var(--my),
+          rgba(154, 203, 255, calc(0.16 + var(--glow-intensity) * 0.28)),
+          rgba(16, 43, 80, 0.22) 65%
+        ),
+        linear-gradient(
+          145deg,
+          rgba(245, 248, 255, 0.14) 0%,
+          rgba(154, 203, 255, 0.06) 42%,
+          rgba(16, 43, 80, 0.34) 100%
+        );
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+
+      /* 3D Specular Glass Edge & Proximity Glow */
+      border: 1px solid rgba(154, 203, 255, calc(0.22 + var(--glow-intensity) * 0.42));
+      box-shadow:
+        0 14px 32px rgba(4, 12, 24, 0.52),
+        0 0 calc(16px + var(--glow-intensity) * 28px) rgba(40, 100, 197, calc(0.12 + var(--glow-intensity) * 0.56)),
+        0 0 calc(8px + var(--glow-intensity) * 14px) rgba(154, 203, 255, calc(var(--glow-intensity) * 0.34)),
+        inset 0 1px 1px rgba(245, 248, 255, 0.46),
+        inset 0 -6px 14px rgba(7, 20, 38, 0.36);
+
+      transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease;
+    }
+
+    /* Specular Liquid Glass Top Rim Highlight */
+    .social-glass-link::before {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      border-radius: 19px;
+      background: linear-gradient(
+        155deg,
+        rgba(245, 248, 255, 0.32) 0%,
+        rgba(154, 203, 255, 0.04) 36%,
+        transparent 62%,
+        rgba(40, 100, 197, 0.18) 100%
+      );
+      pointer-events: none;
+      opacity: 0.78;
+      transition: opacity 0.35s ease;
+    }
+
+    /* Ambient Outer Halo Aura on Approach & Hover */
+    .social-glass-link::after {
+      content: "";
+      position: absolute;
+      inset: -8px;
+      border-radius: 26px;
+      background: radial-gradient(circle, rgba(154, 203, 255, 0.32), rgba(40, 100, 197, 0.12) 55%, transparent 74%);
+      opacity: calc(var(--glow-intensity) * 0.9);
+      filter: blur(12px);
+      z-index: -1;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .social-glass-link:hover,
+    .social-glass-link:focus-visible {
+      border-color: rgba(245, 248, 255, 0.68);
+      box-shadow:
+        0 20px 38px rgba(4, 12, 24, 0.6),
+        0 0 38px rgba(40, 100, 197, 0.72),
+        0 0 18px rgba(154, 203, 255, 0.55),
+        inset 0 1px 1.5px rgba(245, 248, 255, 0.7),
+        inset 0 -8px 18px rgba(40, 100, 197, 0.38);
+    }
+
+    .social-glass-link:focus-visible {
+      outline: 2px solid var(--ice-blue);
+      outline-offset: 4px;
+    }
+
+    .social-icon-svg {
+      position: relative;
+      z-index: 2;
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+      color: rgba(245, 248, 255, 0.9);
+      filter: drop-shadow(0 2px 8px rgba(7, 20, 38, 0.45));
+      transform: translateZ(14px);
+      transition: transform 0.35s var(--ease-liquid), color 0.3s ease, filter 0.35s ease;
+    }
+
+    .social-glass-link:hover .social-icon-svg,
+    .social-glass-link:focus-visible .social-icon-svg {
+      color: #FFFFFF;
+      filter: drop-shadow(0 0 12px rgba(154, 203, 255, 0.9));
+      transform: translateZ(20px) scale(1.1);
+    }
+
+    /* Refined Floating Glass Tooltip */
+    .social-tooltip {
+      position: absolute;
+      bottom: calc(100% + 14px);
+      left: 50%;
+      transform: translate3d(-50%, 8px, 0) scale(0.92);
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(10, 28, 54, 0.78);
+      border: 1px solid rgba(154, 203, 255, 0.34);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: var(--soft-white);
+      font-family: var(--font-editorial);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      box-shadow: 0 10px 26px rgba(4, 12, 24, 0.5), 0 0 16px rgba(40, 100, 197, 0.35);
+      transition:
+        opacity 0.28s var(--ease-cinematic),
+        transform 0.34s var(--ease-cinematic);
+      z-index: 20;
+    }
+
+    .social-glass-link:hover .social-tooltip,
+    .social-glass-link:focus-visible .social-tooltip {
+      opacity: 1;
+      transform: translate3d(-50%, 0px, 0) scale(1);
+    }
+
+    /* --- MINIMAL COPYRIGHT FOOTER --- */
+    .copyright-footer {
+      grid-area: footer;
+      font-size: 0.76rem;
+      font-weight: 400;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(154, 203, 255, 0.56);
+      opacity: 0;
+      transform: translate3d(0, 12px, 0);
+      transition: opacity 1s var(--ease-cinematic) 1s, transform 1s var(--ease-cinematic) 1s;
+    }
+
+    body.is-ready .copyright-footer {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* ==========================================================================
+       6. SUBTLE CUSTOM CURSOR (FINE POINTERS ONLY)
+       ========================================================================== */
+    .cursor-ring,
+    .cursor-dot {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0;
+      border-radius: 50%;
+      will-change: transform, width, height, opacity;
+      transition: opacity 0.4s ease;
+    }
+
+    .cursor-ring {
+      width: 34px;
+      height: 34px;
+      margin-left: -17px;
+      margin-top: -17px;
+      border: 1px solid rgba(154, 203, 255, 0.48);
+      background: radial-gradient(circle, rgba(154, 203, 255, 0.08), transparent 70%);
+      transition:
+        width 0.32s var(--ease-liquid),
+        height 0.32s var(--ease-liquid),
+        margin 0.32s var(--ease-liquid),
+        border-color 0.3s ease,
+        background 0.3s ease,
+        opacity 0.4s ease;
+    }
+
+    .cursor-dot {
+      width: 5px;
+      height: 5px;
+      margin-left: -2.5px;
+      margin-top: -2.5px;
+      background: var(--soft-white);
+      box-shadow: 0 0 12px rgba(154, 203, 255, 0.95);
+    }
+
+    body.cursor-active .cursor-ring,
+    body.cursor-active .cursor-dot {
+      opacity: 1;
+    }
+
+    body.cursor-hovering .cursor-ring {
+      width: 56px;
+      height: 56px;
+      margin-left: -28px;
+      margin-top: -28px;
+      border-color: rgba(245, 248, 255, 0.78);
+      background: radial-gradient(circle, rgba(154, 203, 255, 0.16), rgba(40, 100, 197, 0.08) 65%, transparent);
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      .cursor-ring,
+      .cursor-dot,
+      .ambient-cursor-light {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       7. RESPONSIVE ADAPTATION (TABLET & MOBILE)
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .brand-sub-row {
+        margin-left: clamp(4px, 14vw, 120px);
+      }
+
+      .lower-stage {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+          "tagline"
+          "socials"
+          "footer";
+        gap: 28px;
+        padding-left: 0;
+      }
+
+      .identity-bar,
+      .hero-composition {
+        padding-left: 0;
+      }
+
+      .social-constellation {
+        justify-content: flex-start;
+        padding-top: 8px;
+        padding-bottom: 10px;
+      }
+
+      .hairline-v {
+        left: 20px;
+        opacity: 0.45;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .canvas-stage {
+        padding: 24px 20px 28px;
+        gap: 20px;
+      }
+
+      .personal-signature {
+        padding: 8px 16px 8px 12px;
+        gap: 10px;
+      }
+
+      .personal-name {
+        font-size: 0.72rem;
+        letter-spacing: 0.28em;
+        margin-right: -0.28em;
+      }
+
+      .brand-title,
+      .brand-ghost {
+        font-size: clamp(3.05rem, 17.5vw, 5.4rem);
+      }
+
+      .brand-ghost {
+        transform: translate3d(6px, 7px, 0);
+      }
+
+      .brand-sub-row {
+        margin-left: auto;
+        justify-content: flex-end;
+        width: 100%;
+        margin-top: 14px;
+      }
+
+      .brand-sub {
+        font-size: 0.85rem;
+        letter-spacing: 0.42em;
+        margin-right: -0.42em;
+      }
+
+      .tagline-text {
+        font-size: 1.04rem;
+        padding-left: 14px;
+      }
+
+      .social-constellation {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .social-slot:nth-child(2) { --float-offset: -6px; }
+      .social-slot:nth-child(4) { --float-offset: -6px; }
+
+      .social-glass-link {
+        width: 52px;
+        height: 52px;
+        border-radius: 17px;
+      }
+
+      .social-glass-link::before {
+        border-radius: 16px;
+      }
+
+      .social-icon-svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      .copyright-footer {
+        font-size: 0.68rem;
+        letter-spacing: 0.18em;
+        text-align: left;
+      }
+    }
+
+    /* ==========================================================================
+       8. ACCESSIBILITY: PREFERS-REDUCED-MOTION
+       ========================================================================== */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+
+      .char {
+        transform: none !important;
+        opacity: 1 !important;
+        filter: none !important;
+      }
+
+      .personal-signature,
+      .brand-sub-row,
+      .tagline-block,
+      .social-slot,
+      .copyright-footer,
+      .brand-ghost,
+      .editorial-grid-lines,
+      #art-canvas {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .entrance-veil {
+        display: none !important;
+      }
+
+      .cursor-ring,
+      .cursor-dot {
+        display: none !important;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="aurora" aria-hidden="true">
-  <div class="b b1"></div><div class="b b2"></div><div class="b b3"></div><div class="b b4"></div>
-</div>
-<div class="shade" aria-hidden="true"></div>
-<div class="glow" aria-hidden="true"></div>
-<div class="frame" aria-hidden="true"></div>
+  <!-- Cinematic Entrance Veil -->
+  <div class="entrance-veil" aria-hidden="true"></div>
 
-<div class="page">
-  <header>
-    <div class="mono fade d0" aria-hidden="true">N</div>
-  </header>
+  <!-- Layer 0: Living Animated Mesh Gradient -->
+  <div class="stage-bg" aria-hidden="true">
+    <div class="mesh-layer" data-parallax="0.025">
+      <div class="mesh-orb mesh-orb--1"></div>
+      <div class="mesh-orb mesh-orb--2"></div>
+      <div class="mesh-orb mesh-orb--3"></div>
+    </div>
+  </div>
 
-  <main class="intro">
-    <h1 aria-label="Nunha Creative">
-      <span class="line" aria-hidden="true"><span>Nunha</span></span>
-      <span class="line" aria-hidden="true"><span>Creative</span></span>
-    </h1>
-    <div class="rule" aria-hidden="true"></div>
+  <!-- Layer 1: Real-Time 3D Liquid Sphere & Abstract Chrome Objects (WebGL + Canvas 2D Fallback) -->
+  <canvas id="art-canvas" aria-hidden="true"></canvas>
 
-    <!-- Ganti kalimat ini dengan profil Anda yang sebenarnya -->
-    <p class="lead fade d1">Kreator visual dan digital. Merancang tampilan yang sederhana, rapi, dan berkesan.</p>
+  <!-- Layer 2: Interactive Ambient Cursor Lighting & Subtle Architectural Depth -->
+  <div class="ambient-cursor-light" aria-hidden="true"></div>
+  <div class="editorial-grid-lines" aria-hidden="true">
+    <div class="hairline-v"></div>
+    <div class="hairline-arc" data-parallax="0.035"></div>
+  </div>
 
-    <!-- Ganti "usernameanda" dengan username Anda -->
-    <ul class="links fade d2">
-      <li>
-        <a href="https://instagram.com/kang_ujeck" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg>
-        </a>
-      </li>
-      <li>
-        <a href="https://facebook.com/kang.ujeck" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8h2.7l.5-3.3h-3.2V7.6c0-.9.4-1.6 1.7-1.6h1.6V3.2C16.4 3.1 15.4 3 14.4 3 12 3 10.2 4.4 10.2 7.2v2.5H7.5V13h2.7v8z"/></svg>
-        </a>
-      </li>
-      <li>
-        <a href="https://tiktok.com/@kang_ujeck" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
-        </a>
-      </li>
-      <li>
-        <a href="https://threads.net/@kang_ujeck" target="_blank" rel="noopener" aria-label="Threads" title="Threads">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="18" text-anchor="middle" font-size="19" font-weight="600" fill="currentColor" font-family="Manrope, Arial, sans-serif">@</text></svg>
-        </a>
-      </li>
-      <li>
-        <a href="https://x.com/@kang_ujeck" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
-        </a>
-      </li>
-    </ul>
+  <!-- Layer 3: Subtle Tactile Noise Grain -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Subtle Custom Interactive Cursor -->
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Layer 4: Asymmetric Minimal Content Stage -->
+  <main class="canvas-stage">
+    <!-- Personal Identity Anchor -->
+    <header class="identity-bar" data-parallax="-0.015">
+      <div class="personal-signature">
+        <span class="signature-orb" aria-hidden="true"></span>
+        <span class="personal-name">KANG UJECK</span>
+      </div>
+    </header>
+
+    <!-- Dominant Oversized Hero Typography -->
+    <section class="hero-composition" aria-label="NUNHA CREATIVE">
+      <div class="brand-lockup" data-parallax="-0.028">
+        <!-- 3D Editorial Ghost Echo -->
+        <div class="brand-ghost" aria-hidden="true">NUNHA</div>
+
+        <!-- Primary Oversized Metallic Blue Title -->
+        <h1 class="brand-title" aria-label="NUNHA CREATIVE">
+          <span class="char-mask" aria-hidden="true"><span class="char" style="--i:0">N</span></span>
+          <span class="char-mask" aria-hidden="true"><span class="char" style="--i:1">U</span></span>
+          <span class="char-mask" aria-hidden="true"><span class="char" style="--i:2">N</span></span>
+          <span class="char-mask" aria-hidden="true"><span class="char" style="--i:3">H</span></span>
+          <span class="char-mask" aria-hidden="true"><span class="char" style="--i:4">A</span></span>
+        </h1>
+
+        <!-- Asymmetric Complement -->
+        <div class="brand-sub-row">
+          <span class="brand-rule" aria-hidden="true"></span>
+          <span class="brand-sub" aria-hidden="true">CREATIVE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Lower Stage: Tagline, Copyright & Floating Glass Social Icons -->
+    <div class="lower-stage">
+      <div class="tagline-block" data-parallax="-0.016">
+        <p class="tagline-text">Creative Ideas. <span>Digital Experiences.</span></p>
+      </div>
+
+      <!-- Sole Interactive Section: Five Floating Liquid Glass Social Media Icons -->
+      <section class="social-constellation" aria-label="Social Media">
+        <!-- Instagram -->
+        <div class="social-slot" style="--idx:0">
+          <div class="social-float-wrap">
+            <a
+              class="social-glass-link"
+              href="https://www.instagram.com/kang_ujeck"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram Kang Ujeck"
+            >
+              <span class="social-tooltip" role="tooltip">Instagram</span>
+              <svg class="social-icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Facebook -->
+        <div class="social-slot" style="--idx:1">
+          <div class="social-float-wrap">
+            <a
+              class="social-glass-link"
+              href="https://www.facebook.com/kang.ujeck"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook Kang Ujeck"
+            >
+              <span class="social-tooltip" role="tooltip">Facebook</span>
+              <svg class="social-icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- TikTok -->
+        <div class="social-slot" style="--idx:2">
+          <div class="social-float-wrap">
+            <a
+              class="social-glass-link"
+              href="https://www.tiktok.com/@kang_ujeck"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok Kang Ujeck"
+            >
+              <span class="social-tooltip" role="tooltip">TikTok</span>
+              <svg class="social-icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Threads -->
+        <div class="social-slot" style="--idx:3">
+          <div class="social-float-wrap">
+            <a
+              class="social-glass-link"
+              href="https://www.threads.com/@kang_ujeck"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Threads Kang Ujeck"
+            >
+              <span class="social-tooltip" role="tooltip">Threads</span>
+              <svg class="social-icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- X -->
+        <div class="social-slot" style="--idx:4">
+          <div class="social-float-wrap">
+            <a
+              class="social-glass-link"
+              href="https://x.com/kang_ujeck"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X Kang Ujeck"
+            >
+              <span class="social-tooltip" role="tooltip">X</span>
+              <svg class="social-icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Automatic Copyright Footer -->
+      <footer class="copyright-footer">
+        &copy; <span id="copyright-year">2026</span> NUNHA CREATIVE.
+      </footer>
+    </div>
   </main>
 
-  <footer>&copy; NUNHA CREATIVE 2026</footer>
-</div>
+  <script>
+    (function () {
+      'use strict';
 
-<script>
-  // Cahaya mengikuti kursor dengan gerakan halus.
-  (function () {
-    var root = document.documentElement;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    var tx = innerWidth * .7, ty = innerHeight * .3, x = tx, y = ty, running = false;
-    function step() {
-      x += (tx - x) * .08; y += (ty - y) * .08;
-      root.style.setProperty("--x", x + "px");
-      root.style.setProperty("--y", y + "px");
-      if (Math.abs(tx - x) > .5 || Math.abs(ty - y) > .5) requestAnimationFrame(step);
-      else running = false;
-    }
-    addEventListener("pointermove", function (e) {
-      tx = e.clientX; ty = e.clientY;
-      if (!running) { running = true; requestAnimationFrame(step); }
-    });
-  })();
-</script>
+      /* ========================================================================
+         1. AUTOMATIC COPYRIGHT YEAR & MOTION PREFERENCE
+         ======================================================================== */
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      const prefersReducedMotion =
+        window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isFinePointer =
+        window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      /* Trigger cinematic entrance after first paint */
+      window.addEventListener('DOMContentLoaded', () => {
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            document.body.classList.add('is-ready');
+          });
+        });
+      });
+
+      /* Shared Smooth Pointer State */
+      const pointer = {
+        targetX: window.innerWidth * 0.62,
+        targetY: window.innerHeight * 0.42,
+        x: window.innerWidth * 0.62,
+        y: window.innerHeight * 0.42,
+        normX: 0.15,
+        normY: -0.1,
+        active: false
+      };
+
+      /* ========================================================================
+         2. REAL-TIME 3D LIQUID SPHERE & ABSTRACT CHROME SCULPTURE (WEBGL + 2D FALLBACK)
+         ======================================================================== */
+      const canvas = document.getElementById('art-canvas');
+
+      function initWebGLArtwork(canvasEl) {
+        let gl = null;
+        try {
+          gl = canvasEl.getContext('webgl', {
+            alpha: true,
+            antialias: false,
+            depth: false,
+            stencil: false,
+            powerPreference: 'high-performance'
+          });
+        } catch (err) {
+          return null;
+        }
+        if (!gl) return null;
+
+        const vertexShaderSrc = `
+          attribute vec2 aPos;
+          varying vec2 vUv;
+          void main() {
+            vUv = aPos * 0.5 + 0.5;
+            gl_Position = vec4(aPos, 0.0, 1.0);
+          }
+        `;
+
+        /* Lightweight SDF Raymarching Shader:
+           - Floating 3D Liquid Glass/Mercury Sphere with organic fluid ripples
+           - Orbiting Liquid Droplets smoothly fused via smooth-minimum (smin)
+           - Sculptural Abstract Chrome Torus Ring & Secondary Chrome Orbit
+           - Studio Calm Blue Environment Reflections & Volumetric Ambient Glow */
+        const fragmentShaderSrc = `
+          #ifdef GL_FRAGMENT_PRECISION_HIGH
+            precision highp float;
+          #else
+            precision mediump float;
+          #endif
+
+          varying vec2 vUv;
+          uniform vec2 uRes;
+          uniform float uTime;
+          uniform vec2 uMouse;
+          uniform vec2 uCenter;
+
+          mat2 rot(float a) {
+            float c = cos(a), s = sin(a);
+            return mat2(c, -s, s, c);
+          }
+
+          /* Smooth polynomial minimum for liquid metaball surface tension */
+          float smin(float a, float b, float k) {
+            float h = clamp(0.5 + 0.5 * (b - a) / k, 0.0, 1.0);
+            return mix(b, a, h) - k * h * (1.0 - h);
+          }
+
+          float sdTorus(vec3 p, vec2 t) {
+            vec2 q = vec2(length(p.xz) - t.x, p.y);
+            return length(q) - t.y;
+          }
+
+          /* Returns vec2(distance, materialId: 0.0 = liquid glass sphere, 1.0 = abstract chrome) */
+          vec2 mapScene(vec3 p) {
+            float t = uTime;
+
+            /* Subtle camera-space sculptural sway */
+            vec3 q = p;
+            q.xz *= rot(uMouse.x * 0.42 + t * 0.14);
+            q.yz *= rot(uMouse.y * 0.30 + sin(t * 0.35) * 0.12);
+
+            /* 1. Primary Floating 3D Liquid Sphere */
+            vec3 sp = q - vec3(0.0, sin(t * 0.85) * 0.08, 0.0);
+            float ripple =
+              sin(sp.x * 3.1 + t * 1.15) *
+              cos(sp.y * 2.9 - t * 0.95) *
+              sin(sp.z * 3.0 + t * 0.8) * 0.095 +
+              sin(length(sp.xy) * 5.2 - t * 1.4) * 0.025;
+            float dSphere = length(sp) - (0.92 + ripple);
+
+            /* 2. Orbiting Liquid Droplets with organic fusion */
+            vec3 d1Pos = vec3(cos(t * 0.68) * 1.24, sin(t * 0.92) * 0.56 + 0.25, sin(t * 0.68) * 0.78);
+            float dDrop1 = length(q - d1Pos) - 0.23;
+
+            vec3 d2Pos = vec3(-cos(t * 0.52 + 1.4) * 1.15, cos(t * 0.76) * 0.68 - 0.18, cos(t * 0.52) * 0.88);
+            float dDrop2 = length(q - d2Pos) - 0.16;
+
+            float dLiquid = smin(dSphere, dDrop1, 0.36);
+            dLiquid = smin(dLiquid, dDrop2, 0.28);
+
+            /* 3. Abstract Chrome Torus Ring wrapping asymmetrically around the sphere */
+            vec3 tp = q;
+            tp.xy *= rot(0.58 + sin(t * 0.38) * 0.18);
+            tp.yz *= rot(0.92 + t * 0.22);
+            tp.y += sin(atan(tp.z, tp.x) * 2.0 + t * 0.9) * 0.09;
+            float dChrome1 = sdTorus(tp, vec2(1.48, 0.082 + 0.018 * sin(atan(tp.z, tp.x) * 3.0 - t)));
+
+            /* 4. Secondary Abstract Chrome Arc / Micro-Ring for layered depth */
+            vec3 tp2 = q - vec3(-0.32, 0.18, -0.35);
+            tp2.xz *= rot(-0.75 - t * 0.18);
+            tp2.xy *= rot(-0.82 + cos(t * 0.44) * 0.14);
+            float dChrome2 = sdTorus(tp2, vec2(1.12, 0.038));
+
+            float dChrome = min(dChrome1, dChrome2);
+
+            if (dLiquid < dChrome) {
+              return vec2(dLiquid, 0.0);
+            }
+            return vec2(dChrome, 1.0);
+          }
+
+          vec3 calcNormal(vec3 p) {
+            vec2 e = vec2(0.0022, -0.0022);
+            return normalize(
+              e.xyy * mapScene(p + e.xyy).x +
+              e.yyx * mapScene(p + e.yyx).x +
+              e.yxy * mapScene(p + e.yxy).x +
+              e.xxx * mapScene(p + e.xxx).x
+            );
+          }
+
+          /* Studio Calm Blue Reflection Environment Map */
+          vec3 sampleStudioEnv(vec3 dir, float isChrome) {
+            vec3 deepNavy     = vec3(0.027, 0.078, 0.149); /* #071426 */
+            vec3 midnightBlue = vec3(0.063, 0.169, 0.314); /* #102B50 */
+            vec3 cobaltBlue   = vec3(0.157, 0.392, 0.773); /* #2864C5 */
+            vec3 iceBlue      = vec3(0.604, 0.796, 1.000); /* #9ACBFF */
+            vec3 softWhite    = vec3(0.961, 0.973, 1.000); /* #F5F8FF */
+
+            float up = dir.y * 0.5 + 0.5;
+            vec3 col = mix(deepNavy, midnightBlue, smoothstep(0.05, 0.55, up));
+            col = mix(col, cobaltBlue, smoothstep(0.45, 0.92, up) * 0.75);
+
+            /* Studio curved softbox strips for high-end glass & chrome highlights */
+            float strip1 = smoothstep(0.66, 0.94, dot(dir, normalize(vec3(0.62, 0.68, 0.42))));
+            float strip2 = smoothstep(0.76, 0.96, dot(dir, normalize(vec3(-0.74, 0.34, 0.52))));
+            float rimBand = smoothstep(0.18, 0.0, abs(dir.y + sin(dir.x * 2.5 + uTime * 0.3) * 0.22));
+
+            col += iceBlue * strip1 * (isChrome > 0.5 ? 1.15 : 0.85);
+            col += softWhite * pow(strip1, 3.0) * (isChrome > 0.5 ? 1.4 : 0.95);
+            col += cobaltBlue * strip2 * 0.9;
+            col += iceBlue * rimBand * (isChrome > 0.5 ? 0.55 : 0.24);
+
+            return col;
+          }
+
+          void main() {
+            vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / min(uRes.x, uRes.y);
+            uv -= uCenter;
+
+            /* Subtle camera position & pointer parallax */
+            vec3 ro = vec3(uMouse.x * 0.28, uMouse.y * 0.22, 4.15);
+            vec3 rd = normalize(vec3(uv, -1.62));
+
+            float dist = 0.0;
+            float matId = 0.0;
+            float minGlowDist = 10.0;
+            bool hit = false;
+
+            /* Fast Bounding-Sphere Culling for empty pixels */
+            float b = dot(ro, rd);
+            float c = dot(ro, ro) - 2.35 * 2.35;
+            float disc = b * b - c;
+
+            if (disc > 0.0) {
+              float tStart = max(0.0, -b - sqrt(disc));
+              dist = tStart;
+              for (int i = 0; i < 54; i++) {
+                vec3 p = ro + rd * dist;
+                vec2 res = mapScene(p);
+                minGlowDist = min(minGlowDist, res.x);
+                if (res.x < 0.0022) {
+                  hit = true;
+                  matId = res.y;
+                  break;
+                }
+                dist += res.x * 0.92;
+                if (dist > 8.5) break;
+              }
+            }
+
+            /* Volumetric Soft Blue Halo around sculpture */
+            float radialFalloff = exp(-length(uv) * 2.15);
+            vec3 haloCol = vec3(0.157, 0.392, 0.773) * radialFalloff * 0.22;
+            if (minGlowDist < 2.0) {
+              float aura = exp(-minGlowDist * 3.8);
+              haloCol += mix(vec3(0.157, 0.392, 0.773), vec3(0.604, 0.796, 1.0), 0.45) * aura * 0.32;
+            }
+
+            if (!hit) {
+              float haloAlpha = clamp(length(haloCol) * 0.9, 0.0, 0.55);
+              gl_FragColor = vec4(haloCol, haloAlpha);
+              return;
+            }
+
+            vec3 p = ro + rd * dist;
+            vec3 N = calcNormal(p);
+            vec3 V = -rd;
+            vec3 R = reflect(rd, N);
+
+            float fresnel = pow(1.0 - max(dot(N, V), 0.0), 3.1);
+
+            /* Interactive key light following mouse */
+            vec3 lightPos = normalize(vec3(0.55 + uMouse.x * 0.9, 0.65 - uMouse.y * 0.7, 0.82));
+            vec3 H = normalize(lightPos + V);
+            float spec = pow(max(dot(N, H), 0.0), matId > 0.5 ? 72.0 : 48.0);
+            float diff = max(dot(N, lightPos), 0.0);
+
+            vec3 envRefl = sampleStudioEnv(R, matId);
+            vec3 color = vec3(0.0);
+            float alpha = 1.0;
+
+            if (matId < 0.5) {
+              /* Material 0: Liquid Glass / Sapphire Fluid Sphere */
+              vec3 refrDir = refract(rd, N, 0.82);
+              vec3 internalCol = sampleStudioEnv(refrDir, 0.0) * vec3(0.55, 0.78, 1.05);
+              vec3 deepCore = mix(vec3(0.032, 0.095, 0.21), vec3(0.157, 0.392, 0.773), diff * 0.65);
+
+              color = mix(deepCore * 0.75 + internalCol * 0.55, envRefl, 0.35 + fresnel * 0.62);
+              color += vec3(0.604, 0.796, 1.0) * fresnel * 0.88;
+              color += vec3(0.961, 0.973, 1.0) * spec * 1.15;
+              /* Subtle internal glass translucency */
+              alpha = clamp(0.76 + fresnel * 0.24 + spec * 0.2, 0.0, 0.98);
+            } else {
+              /* Material 1: Liquid Silver-Blue Abstract Chrome */
+              vec3 chromeBase = envRefl * vec3(0.84, 0.92, 1.06);
+              float chromeContrast = smoothstep(0.15, 0.9, abs(R.y));
+              color = mix(vec3(0.04, 0.11, 0.23), chromeBase, 0.42 + chromeContrast * 0.58);
+              color += vec3(0.604, 0.796, 1.0) * fresnel * 0.75;
+              color += vec3(0.961, 0.973, 1.0) * spec * 1.45;
+              alpha = 0.98;
+            }
+
+            /* Subtle atmospheric integration & tone polish */
+            color += haloCol * 0.35;
+            color = color / (1.0 + color * 0.28);
+            color = pow(clamp(color, 0.0, 1.0), vec3(0.94));
+
+            gl_FragColor = vec4(color, alpha);
+          }
+        `;
+
+        function compileShader(type, source) {
+          const shader = gl.createShader(type);
+          gl.shaderSource(shader, source);
+          gl.compileShader(shader);
+          if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+            gl.deleteShader(shader);
+            return null;
+          }
+          return shader;
+        }
+
+        const vs = compileShader(gl.VERTEX_SHADER, vertexShaderSrc);
+        const fs = compileShader(gl.FRAGMENT_SHADER, fragmentShaderSrc);
+        if (!vs || !fs) return null;
+
+        const program = gl.createProgram();
+        gl.attachShader(program, vs);
+        gl.attachShader(program, fs);
+        gl.linkProgram(program);
+        if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+          gl.deleteProgram(program);
+          return null;
+        }
+
+        const buffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+        gl.bufferData(
+          gl.ARRAY_BUFFER,
+          new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]),
+          gl.STATIC_DRAW
+        );
+
+        const posLoc = gl.getAttribLocation(program, 'aPos');
+        const uRes = gl.getUniformLocation(program, 'uRes');
+        const uTime = gl.getUniformLocation(program, 'uTime');
+        const uMouse = gl.getUniformLocation(program, 'uMouse');
+        const uCenter = gl.getUniformLocation(program, 'uCenter');
+
+        gl.useProgram(program);
+        gl.enableVertexAttribArray(posLoc);
+        gl.vertexAttribPointer(posLoc, 2, gl.FLOAT, false, 0, 0);
+        gl.enable(gl.BLEND);
+        gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          const w = Math.max(1, Math.floor(window.innerWidth * dpr));
+          const h = Math.max(1, Math.floor(window.innerHeight * dpr));
+          if (canvasEl.width !== w || canvasEl.height !== h) {
+            canvasEl.width = w;
+            canvasEl.height = h;
+          }
+          gl.viewport(0, 0, w, h);
+        }
+
+        function render(elapsedSec, mx, my) {
+          const w = canvasEl.width;
+          const h = canvasEl.height;
+          const isMobile = window.innerWidth < 820;
+
+          /* Asymmetric artistic placement: right-upper-center on desktop, balanced upper-center on mobile */
+          const offsetX = isMobile ? 0.04 : 0.34;
+          const offsetY = isMobile ? 0.08 : 0.06;
+
+          gl.clearColor(0, 0, 0, 0);
+          gl.clear(gl.COLOR_BUFFER_BIT);
+          gl.uniform2f(uRes, w, h);
+          gl.uniform1f(uTime, elapsedSec);
+          gl.uniform2f(uMouse, mx, my);
+          gl.uniform2f(uCenter, offsetX, offsetY);
+          gl.drawArrays(gl.TRIANGLES, 0, 6);
+        }
+
+        resize();
+        return { resize, render };
+      }
+
+      /* Graceful Canvas 2D Fallback if WebGL is unavailable */
+      function initCanvas2DFallback(canvasEl) {
+        const ctx = canvasEl.getContext('2d');
+        if (!ctx) return null;
+
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          canvasEl.width = Math.floor(window.innerWidth * dpr);
+          canvasEl.height = Math.floor(window.innerHeight * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function render(t, mx, my) {
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          ctx.clearRect(0, 0, w, h);
+
+          const isMobile = w < 820;
+          const cx = (isMobile ? w * 0.56 : w * 0.68) + mx * 28;
+          const cy = (isMobile ? h * 0.42 : h * 0.46) + my * 22 + Math.sin(t * 0.9) * 10;
+          const r = Math.min(w, h) * (isMobile ? 0.25 : 0.23);
+
+          /* Outer ambient bloom */
+          const bloom = ctx.createRadialGradient(cx, cy, r * 0.3, cx, cy, r * 2.1);
+          bloom.addColorStop(0, 'rgba(154, 203, 255, 0.25)');
+          bloom.addColorStop(0.5, 'rgba(40, 100, 197, 0.14)');
+          bloom.addColorStop(1, 'rgba(7, 20, 38, 0)');
+          ctx.fillStyle = bloom;
+          ctx.beginPath();
+          ctx.arc(cx, cy, r * 2.1, 0, Math.PI * 2);
+          ctx.fill();
+
+          /* Chrome orbit back ring */
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.rotate(-0.45 + Math.sin(t * 0.3) * 0.08);
+          ctx.scale(1, 0.36);
+          const ringGrad = ctx.createLinearGradient(-r * 1.5, -r, r * 1.5, r);
+          ringGrad.addColorStop(0, 'rgba(245, 248, 255, 0.85)');
+          ringGrad.addColorStop(0.35, 'rgba(40, 100, 197, 0.4)');
+          ringGrad.addColorStop(0.65, 'rgba(154, 203, 255, 0.9)');
+          ringGrad.addColorStop(1, 'rgba(16, 43, 80, 0.5)');
+          ctx.strokeStyle = ringGrad;
+          ctx.lineWidth = 10;
+          ctx.beginPath();
+          ctx.arc(0, 0, r * 1.55, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+
+          /* 3D Liquid Sphere */
+          const sphereGrad = ctx.createRadialGradient(
+            cx - r * 0.35 + mx * 16,
+            cy - r * 0.35 + my * 16,
+            r * 0.08,
+            cx,
+            cy,
+            r
+          );
+          sphereGrad.addColorStop(0, 'rgba(245, 248, 255, 0.95)');
+          sphereGrad.addColorStop(0.24, 'rgba(154, 203, 255, 0.82)');
+          sphereGrad.addColorStop(0.58, 'rgba(40, 100, 197, 0.72)');
+          sphereGrad.addColorStop(0.88, 'rgba(16, 43, 80, 0.88)');
+          sphereGrad.addColorStop(1, 'rgba(154, 203, 255, 0.55)');
+
+          ctx.fillStyle = sphereGrad;
+          ctx.beginPath();
+          ctx.arc(cx, cy, r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        resize();
+        return { resize, render };
+      }
+
+      const artwork = canvas ? initWebGLArtwork(canvas) || initCanvas2DFallback(canvas) : null;
+
+      /* ========================================================================
+         3. INTERACTIVE MOTION: PARALLAX, MAGNETIC GLASS ICONS & PROXIMITY GLOW
+         ======================================================================== */
+      const parallaxNodes = Array.from(document.querySelectorAll('[data-parallax]'));
+      const socialLinks = Array.from(document.querySelectorAll('.social-glass-link'));
+      const cursorRing = document.querySelector('.cursor-ring');
+      const cursorDot = document.querySelector('.cursor-dot');
+
+      const cursorPos = { x: pointer.x, y: pointer.y };
+
+      /* Track social icon hover states for magnetic & 3D glass tilt */
+      const socialStates = socialLinks.map((el) => ({
+        el,
+        tx: 0,
+        ty: 0,
+        rx: 0,
+        ry: 0,
+        curTx: 0,
+        curTy: 0,
+        curRx: 0,
+        curRy: 0,
+        hovered: false
+      }));
+
+      if (isFinePointer && !prefersReducedMotion) {
+        window.addEventListener(
+          'pointermove',
+          (e) => {
+            pointer.targetX = e.clientX;
+            pointer.targetY = e.clientY;
+            if (!pointer.active) {
+              pointer.active = true;
+              document.body.classList.add('cursor-active');
+            }
+          },
+          { passive: true }
+        );
+
+        document.addEventListener('pointerleave', () => {
+          document.body.classList.remove('cursor-active', 'cursor-hovering');
+          pointer.active = false;
+        });
+
+        socialStates.forEach((state) => {
+          state.el.addEventListener('pointerenter', () => {
+            state.hovered = true;
+            document.body.classList.add('cursor-hovering');
+          });
+          state.el.addEventListener('pointerleave', () => {
+            state.hovered = false;
+            state.tx = 0;
+            state.ty = 0;
+            state.rx = 0;
+            state.ry = 0;
+            document.body.classList.remove('cursor-hovering');
+          });
+        });
+      }
+
+      /* Handle Responsive Resize */
+      let resizeTimer = null;
+      window.addEventListener(
+        'resize',
+        () => {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(() => {
+            if (artwork) {
+              artwork.resize();
+              if (prefersReducedMotion) {
+                artwork.render(1.8, 0.15, -0.1);
+              }
+            }
+          }, 80);
+        },
+        { passive: true }
+      );
+
+      /* ========================================================================
+         4. UNIFIED HIGH-EFFICIENCY ANIMATION LOOP
+         ======================================================================== */
+      const startTime = performance.now();
+
+      function tick(now) {
+        const elapsed = (now - startTime) * 0.001;
+
+        /* Smoothly interpolate pointer for ambient lighting & parallax */
+        pointer.x += (pointer.targetX - pointer.x) * 0.085;
+        pointer.y += (pointer.targetY - pointer.y) * 0.085;
+
+        const w = window.innerWidth || 1;
+        const h = window.innerHeight || 1;
+        pointer.normX = (pointer.x / w - 0.5) * 2;
+        pointer.normY = (pointer.y / h - 0.5) * 2;
+
+        if (isFinePointer) {
+          document.documentElement.style.setProperty('--pointer-x', pointer.x.toFixed(1) + 'px');
+          document.documentElement.style.setProperty('--pointer-y', pointer.y.toFixed(1) + 'px');
+
+          /* Subtle custom cursor ring + dot */
+          cursorPos.x += (pointer.targetX - cursorPos.x) * 0.2;
+          cursorPos.y += (pointer.targetY - cursorPos.y) * 0.2;
+          if (cursorRing) {
+            cursorRing.style.transform =
+              'translate3d(' + cursorPos.x.toFixed(1) + 'px,' + cursorPos.y.toFixed(1) + 'px,0)';
+          }
+          if (cursorDot) {
+            cursorDot.style.transform =
+              'translate3d(' + pointer.targetX.toFixed(1) + 'px,' + pointer.targetY.toFixed(1) + 'px,0)';
+          }
+
+          /* Multi-layer smooth parallax */
+          for (let i = 0; i < parallaxNodes.length; i++) {
+            const node = parallaxNodes[i];
+            const depth = parseFloat(node.getAttribute('data-parallax')) || 0;
+            const px = pointer.normX * depth * 420;
+            const py = pointer.normY * depth * 320;
+            node.style.transform = 'translate3d(' + px.toFixed(2) + 'px,' + py.toFixed(2) + 'px,0)';
+          }
+
+          /* Magnetic pull, 3D liquid glass tilt & proximity blue glow for social icons */
+          for (let i = 0; i < socialStates.length; i++) {
+            const s = socialStates[i];
+            const rect = s.el.getBoundingClientRect();
+            const cx = rect.left + rect.width * 0.5;
+            const cy = rect.top + rect.height * 0.5;
+            const dx = pointer.targetX - cx;
+            const dy = pointer.targetY - cy;
+            const dist = Math.hypot(dx, dy);
+
+            /* Proximity blue glow within 220px radius */
+            const proximity = pointer.active ? Math.max(0, 1 - dist / 220) : 0;
+            s.el.style.setProperty('--glow-intensity', (proximity * proximity).toFixed(3));
+
+            if (s.hovered || dist < 92) {
+              const pullStrength = s.hovered ? 0.34 : 0.14 * proximity;
+              s.tx = Math.max(-14, Math.min(14, dx * pullStrength));
+              s.ty = Math.max(-14, Math.min(14, dy * pullStrength));
+              s.ry = Math.max(-15, Math.min(15, (dx / (rect.width * 0.5)) * 11));
+              s.rx = Math.max(-15, Math.min(15, -(dy / (rect.height * 0.5)) * 11));
+
+              const localX = ((pointer.targetX - rect.left) / rect.width) * 100;
+              const localY = ((pointer.targetY - rect.top) / rect.height) * 100;
+              s.el.style.setProperty('--mx', Math.max(0, Math.min(100, localX)).toFixed(1) + '%');
+              s.el.style.setProperty('--my', Math.max(0, Math.min(100, localY)).toFixed(1) + '%');
+            } else {
+              s.tx = 0;
+              s.ty = 0;
+              s.rx = 0;
+              s.ry = 0;
+            }
+
+            s.curTx += (s.tx - s.curTx) * 0.16;
+            s.curTy += (s.ty - s.curTy) * 0.16;
+            s.curRx += (s.rx - s.curRx) * 0.16;
+            s.curRy += (s.ry - s.curRy) * 0.16;
+
+            if (
+              Math.abs(s.curTx) > 0.02 ||
+              Math.abs(s.curTy) > 0.02 ||
+              Math.abs(s.curRx) > 0.02 ||
+              Math.abs(s.curRy) > 0.02
+            ) {
+              s.el.style.transform =
+                'translate3d(' +
+                s.curTx.toFixed(2) +
+                'px,' +
+                s.curTy.toFixed(2) +
+                'px,0) rotateX(' +
+                s.curRx.toFixed(2) +
+                'deg) rotateY(' +
+                s.curRy.toFixed(2) +
+                'deg)';
+            } else {
+              s.el.style.transform = '';
+            }
+          }
+        }
+
+        /* Render real-time 3D Liquid Sphere & Chrome Sculpture */
+        if (artwork) {
+          artwork.render(elapsed, pointer.normX, pointer.normY);
+        }
+
+        requestAnimationFrame(tick);
+      }
+
+      /* Launch animation or render crisp static frame for prefers-reduced-motion */
+      if (prefersReducedMotion) {
+        if (artwork) {
+          artwork.render(1.8, 0.15, -0.1);
+        }
+      } else {
+        requestAnimationFrame(tick);
+      }
+    })();
+  </script>
 </body>
 </html>
